@@ -4,7 +4,8 @@ Implementation of **Service 2** from the Compliance Document Review App task roa
 
 > 
 
-## What it does
+## What it do
+
 
 1. Accepts document text and a document ID.
 2. Splits the document into paragraph-based sections.
